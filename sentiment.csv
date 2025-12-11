@@ -1,0 +1,46 @@
+word,weight
+bueno,1
+amable,2
+amabilidad,2
+excelente,3
+perfecto,3
+genial,2
+útil,1
+rápido,1
+eficiente,2
+solucionado,2
+gracias,1
+muchas gracias,2
+muy amable,2
+atento,2
+servicial,2
+feliz,2
+satisfecho,2
+resuelto,2
+
+problema,0
+error,0
+inconveniente,0
+fallo,0
+no funciona,-1
+desconectado,-1
+lento,-1
+mora,-1
+mierda,-3
+mierdas,-3
+puta,-3
+tarde,-1
+demora,-1
+confuso,-1
+dudoso,-1
+frustrado,-2
+molesto,-2
+insatisfecho,-2
+terrible,-3
+horrible,-3
+porquería,-3
+fatal,-3
+pésimo,-3
+mal,-2
+malo,-2
+nefasto,-3

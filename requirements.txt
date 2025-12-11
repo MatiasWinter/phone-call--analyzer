@@ -1,0 +1,4 @@
+SpeechRecognition
+pydub
+nltk
+python-Levenshtein
